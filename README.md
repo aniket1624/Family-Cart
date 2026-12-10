@@ -46,7 +46,7 @@ git init
 git add .
 git commit -m "Add Family Cart ecommerce storefront"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/family-cart-ecommerce.git
+git clone https://github.com/aniket1624/family-cart-ecommerce.git
 git push -u origin main
 ```
-Replace `YOUR-USERNAME` with your GitHub username.
+
